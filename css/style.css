@@ -340,6 +340,7 @@ img {
   color: var(--subtext);
   max-width: 65ch;
   margin: 0;
+  margin-bottom: 2.5rem;
 }
 
 .project-section {
