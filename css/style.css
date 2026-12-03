@@ -288,6 +288,16 @@ img {
 
 /* ---------- PÁGINA INTERNA DE PROJETO ---------- */
 
+.project-band {
+  width: 100%;
+}
+
+.project-band-inner {
+  width: min(900px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
 .project-back {
   display: inline-block;
   margin-bottom: 2.5rem;
