@@ -321,19 +321,21 @@ img {
 
 .project-band-inner h1 {
   margin: 0 0 0.75rem;
+  font-family: inherit;
   font-size: clamp(2.5rem, 6vw, 5rem);
   font-weight: 500;
   letter-spacing: -0.05em;
   line-height: 0.95;
+  color: var(--text);
 }
 
 .project-page-subtitle {
-  font-size: 1.4rem;
-  font-weight: bold;
-  color: var(--secondtittletext);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text);
   margin: 0 0 0.25rem;
 }
-
 .project-page-partner {
   font-size: 1rem;
   color: var(--subtext);
