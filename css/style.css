@@ -295,8 +295,8 @@ img {
 .project-band-inner {
   width: min(900px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 48px 0 8px;}
-
+padding: 48px 0 0;
+   
 .project-back {
   display: inline-block;
   margin-bottom: 2.5rem;
@@ -331,11 +331,12 @@ img {
 
 .project-page-subtitle {
   font-family: inherit;
-  font-size: 1rem;
+  font-size: 1.4rem;
   font-weight: 400;
   color: var(--text);
-  margin: 0 0 0.25rem;
+  margin: 0 0 0.1rem;
 }
+
 .project-page-partner {
   font-size: 1rem;
   color: var(--subtext);
