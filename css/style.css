@@ -341,10 +341,10 @@ img {
 
 
 .project-page-partner {
-  font-size: 1rem;
-  color: var(--subtext);
-  max-width: 65ch;
+  margin-top: 0;
+  margin-bottom: 6.5rem; /* aumente para 7rem ou 8rem se quiser ainda mais espaço */
 }
+
 
 .project-page-subtitle {
   font-family: inherit;
