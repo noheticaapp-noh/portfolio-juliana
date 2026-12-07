@@ -331,17 +331,18 @@ img {
 
 .project-page-subtitle {
   font-family: inherit;
-  font-size: 1rem;
+  font-size: 1.8rem;
   font-weight: 400;
   color: var(--text);
-  margin: 0 0 0.25rem;
+  margin: 0;
+  line-height: 1.2;
 }
+
 .project-page-partner {
   font-size: 1rem;
   color: var(--subtext);
   max-width: 65ch;
   margin: 0;
-  margin-bottom: 2.5rem;
 }
 
 .project-section {
