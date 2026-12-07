@@ -28,7 +28,7 @@
 
 <body>
 
-  <main class="portfolio">
+<main class="portfolio">
 
     <header class="portfolio-header">
       <h1>Juliana Miranda</h1>
@@ -36,14 +36,17 @@
     </header>
 
 
-    <!-- PROJETO DESTAQUE (FONAPP) -->
+    <!-- PROJETO 1: NOHÉTICA -->
     <section class="portfolio-row">
 
       <div class="project project-wide">
-        <img src="assets/printsiteNoh1.png" alt="Nohética website featuring the brand logo, a young girl, and the website's visual layout.">
+        <a href="projects/nohetica.html" title="View Nohética project">
+          <img src="assets/printsiteNoh1.png" alt="Nohética website featuring the brand logo, a young girl, and the website's visual layout.">
+        </a>
         <div class="project-caption">Nohética</div>
         <div class="project-subcaption">Product Conception, UX/UI Design - Site</div>
       </div>
+
     </section>
 
 
@@ -63,19 +66,25 @@
     <section class="portfolio-row">
 
       <div class="project project-wide">
-        <img src="assets/printsiteNoh1.png" alt="Nohética website featuring the brand logo, a young girl, and the website's visual layout.">
-        <div class="project-caption">Nohética</div>
-        <div class="project-subcaption">Product Conception, UX/UI Design - Site</div>
+        <a href="projects/fonapp.html" title="View Fonapp health app project">
+          <img src="assets/fonappprot.png" alt="Fonapp health app featuring its visual identity, logo, and user interface.">
+        </a>
+        <div class="project-caption">Health App</div>
+        <div class="project-subcaption">UX Research, Product Flow, UI/UX Design</div>
       </div>
 
       <div class="project project-tall project-keymockup">
-        <img src="assets/tfonboarding.gif" alt="TF Sports app onboarding screens featuring animated transitions and interface elements.">
+        <a href="projects/tfsports.html" title="View TF Sports project">
+          <img src="assets/tfonboarding.gif" alt="TF Sports app onboarding screens featuring animated transitions and interface elements.">
+        </a>
         <div class="project-caption">Graphic Motion, Onboarding</div>
         <div class="project-subcaption">Interaction & Onboarding Motion</div>
       </div>
 
       <div class="project project-tall project-keymockup">
-        <img src="assets/tf.png" alt="TF Sports app interface assets featuring icons.">
+        <a href="projects/tfsports.html" title="View TF Sports project">
+          <img src="assets/tf.png" alt="TF Sports app interface assets featuring icons.">
+        </a>
         <div class="project-caption">UI/UX, Product Design</div>
         <div class="project-subcaption">Onboarding, Icons, Flow & Aesthetic Adjustments</div>
       </div>
@@ -106,107 +115,71 @@
     <section class="portfolio-row">
 
       <div class="project project-wide">
-        <img src="assets/correasc.png" alt="Game design project featuring character artwork, animation, and user interface elements.">
+        <a href="projects/correascensinho.html" title="View Game project">
+          <img src="assets/correasc.png" alt="Game design project featuring character artwork, animation, and user interface elements.">
+        </a>
         <div class="project-caption">Game</div>
         <div class="project-subcaption">UI/UX, Visual Design & Animation</div>
       </div>
 
       <div class="project project-medium">
-        <img src="assets/ru.png" alt="Rugido app visual identity featuring its logo and user interface design. Colorfull design.">
+        <a href="projects/rugido.html" title="View Rugido App project">
+          <img src="assets/ru.png" alt="Rugido app visual identity featuring its logo and user interface design. Colorfull design.">
+        </a>
         <div class="project-caption">Rugido App</div>
         <div class="project-subcaption">UI/UX Design & Brand Identity</div>
       </div>
 
     </section>
 
-
-    <!-- OUTROS PROJETOS -->
-    <!--
-    <section class="portfolio-row">
-
-      <div class="project project-small">
-        <img src="assets/projeto-9.jpg" alt="Projeto de identidade">
-      </div>
-
-      <div class="project project-small">
-        <img src="assets/projeto-10.jpg" alt="Projeto de ilustração">
-      </div>
-
-      <div class="project project-medium">
-        <img src="assets/projeto-11.jpg" alt="Projeto digital">
-      </div>
-
-    </section>
--->
-    <!-- PROJETOS FINAIS -->
-    <section class="portfolio-row">
-
-      <div class="project project-wide">
-        <img src="assets/correasc.png" alt="Game design project featuring character artwork, animation, and user interface elements.">
-             <div class="project-caption">Game</div>
-         <div class="project-subcaption">Visual Design, Animation, UI/UX</div>
-      </div>
-
-      <div class="project project-medium">
-        <img src="assets/ru.png" alt="Rugido app visual identity featuring its logo and user interface design. Colorfull design.">
-             <div class="project-caption">Rugido App</div>
-         <div class="project-subcaption">Brand id, UI Design</div>
-      </div>
-
-      <div class="project project-medium">
-        <a href="projects/fonapp.html" title="View Fonapp health app project"><img src="assets/fonappprot.png" alt="Fonapp health app featuring its visual identity, logo, and user"></a>
-             <div class="project-caption">Health App</div>
-         <div class="project-subcaption">Brand, Id, UI/UX Design</div>
-      </div>
-
-    </section>
-
   </main>
-<script src="https://unpkg.com/@lottiefiles/dotlottie-web@latest/dist/dotlottie-web.js"></script>
+
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-web@latest/dist/dotlottie-web.js"></script>
 
   <div id="image-modal" class="image-modal">
-  <button class="image-modal-close" aria-label="Fechar">×</button>
-  <img id="modal-image" src="" alt="Project image enlarged">
-</div>
-  
-<script>
-  const animation = document.querySelector('.lottie-animation');
+    <button class="image-modal-close" aria-label="Fechar">×</button>
+    <img id="modal-image" src="" alt="Project image enlarged">
+  </div>
 
-  const dotLottie = new DotLottie({
-    canvas: animation,
-    autoplay: true,
-    loop: true,
-    src: animation.dataset.animation
-  });
-</script>
-
-    <!-- IMAGE MODAL -->
   <script>
-  const modal = document.getElementById("image-modal");
-  const modalImage = document.getElementById("modal-image");
-  const closeButton = document.querySelector(".image-modal-close");
-
-  document.querySelectorAll(".project img").forEach(img => {
-        if (img.closest("a[href*='fonapp']")) return;
-    img.style.cursor = "pointer";
-
-    img.addEventListener("click", () => {
-      modalImage.src = img.src;
-      modalImage.alt = img.alt;
-      modal.classList.add("active");
-    });
-  });
-
-  closeButton.addEventListener("click", () => {
-    modal.classList.remove("active");
-  });
-
-  modal.addEventListener("click", (event) => {
-    if (event.target === modal) {
-      modal.classList.remove("active");
+    const animation = document.querySelector('.lottie-animation');
+    if (animation) {
+      const dotLottie = new DotLottie({
+        canvas: animation,
+        autoplay: true,
+        loop: true,
+        src: animation.dataset.animation
+      });
     }
-  });
-</script>
-  
+  </script>
+
+  <!-- IMAGE MODAL -->
+  <script>
+    const modal = document.getElementById("image-modal");
+    const modalImage = document.getElementById("modal-image");
+    const closeButton = document.querySelector(".image-modal-close");
+
+    document.querySelectorAll(".project img").forEach(img => {
+      if (img.closest("a")) return;
+      img.style.cursor = "pointer";
+
+      img.addEventListener("click", () => {
+        modalImage.src = img.src;
+        modalImage.alt = img.alt;
+        modal.classList.add("active");
+      });
+    });
+
+    closeButton.addEventListener("click", () => {
+      modal.classList.remove("active");
+    });
+
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) {
+        modal.classList.remove("active");
+      }
+    });
+  </script>
+
 </body>
 </html>
