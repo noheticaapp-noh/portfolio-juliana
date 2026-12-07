@@ -329,9 +329,20 @@ img {
   color: var(--text);
    
 }
-.project-band-inner .portfolio-subtitle {
-  margin-bottom: 0;
+.project-band-inner h1 {
+  margin-bottom: 0.5rem;
 }
+
+.project-band-inner .portfolio-subtitle {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-page-partner {
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
 .project-page-subtitle {
   font-family: inherit;
   font-size: 1.8rem;
