@@ -295,7 +295,8 @@ img {
 .project-band-inner {
   width: min(900px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 48px 0 8px;}
+  padding: 48px 0 0; /* era 48px 0 8px */
+}
 
 .project-back {
   display: inline-block;
@@ -312,7 +313,7 @@ img {
 .project-page {
   width: min(900px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 48px 0 100px;
+  padding: 6px 0 100px; /* era 48px 0 100px */
 }
 
 .project-page-header {
@@ -335,12 +336,14 @@ img {
 
 .project-band-inner .portfolio-subtitle {
   margin-top: 0.5rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.25rem; /* era 0.75rem */
 }
 
+
 .project-page-partner {
-  margin-top: 0;
-  margin-bottom: 2rem;
+  font-size: 1rem;
+  color: var(--subtext);
+  max-width: 65ch;
 }
 
 .project-page-subtitle {
