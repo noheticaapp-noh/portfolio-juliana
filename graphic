@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Juliana Miranda">
+  <meta name="description" content="Juliana Miranda is a UX/UI and Product Designer with experience in digital products, mobile apps, interaction design, game design, and visual design.">
+  <meta name="keywords" content="Juliana Miranda, UX Design, UI Design, Product Design, UX/UI Design, User Experience, User Interface Design, Interaction Design, User-Centered Design, Usability Testing, Usability, Wireframing, Prototyping, Mobile App Design, Game Design, Game UX, Augmented Reality, AR Design, Digital Product Design, Visual Design, Graphic Design, Figma, Miro, Jira, Adobe Illustrator, Adobe After Effects, Lottie, UX Pilot, Attention Insight">
+  <meta name="publisher" content="Juliana Miranda">
+  <link rel="canonical" href="https://portfolio-juliana.noheticaapp.workers.dev/">
+  <meta property="og:image" content="https://portfolio-juliana.noheticaapp.workers.dev/assets/portifolioshare.png">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+ <meta property="og:title" content="Juliana Miranda | UX/UI & Product Designer Portfolio">
+ <meta property="og:description" content="Multidisciplinary designer specializing in UX/UI, Product Design, interaction design, and visual design.">
+ <meta property="og:url" content="https://portfolio-juliana.noheticaapp.workers.dev/">
+ <meta property="og:locale" content="en_US">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta property="og:site_name" content="Juliana Miranda — Portfolio">
+ <meta name="twitter:title" content="Juliana Miranda | UX/UI & Product Designer Portfolio">
+<meta name="twitter:description" content="Juliana Miranda is a UX/UI and Product Designer with experience in digital products, mobile apps, interaction design, game design, and visual design.">
+<meta name="twitter:image" content="https://portfolio-juliana.noheticaapp.workers.dev/assets/portifolioshare.png">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juliana Miranda — Portfolio</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <main class="portfolio">
+
+    <header class="portfolio-header">
+      <h1>Juliana Miranda</h1>
+      <p class="portfolio-subtitle">Graphic Designer | Ui/Ux, Product Designer</p>
+    </header>
+
+
+    <!-- PROJETO 1 -->
+    <section class="portfolio-row">
+
+      <div class="project project-wide">
+        <img src="assets/printsiteNoh1.png" alt="Nohética website featuring the brand logo, a young girl, and the website's visual layout.">
+        <div class="project-caption">Nohética</div>
+         <div class="project-subcaption">Graphic Design - Site</div>
+      </div>
+     
+
+      <div class="project project-tall">
+        <img src="assets/macum.png" alt="Macumbarteira T-shirt featuring original watercolor artwork and graphic design.">
+             <div class="project-caption">T´shirts Brand</div>
+         <div class="project-subcaption">Graphic Design - Watercolour and Design</div>
+      </div>
+
+    </section>
+
+
+    <!-- BLOCO DE TEXTO -->
+    <section class="portfolio-row">
+
+      <div class="text-card">
+        <p>
+I’m a designer with more than 15 years of experience creating graphic design, digital experiences, and visual systems that connect brands, products, and people.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- PROJETOS GRÁFICOS -->
+    <section class="portfolio-row">
+
+      <div class="project project-medium">
+        <img src="assets/lacosdeafeto.png" alt="Laços de Afeto graphic design project featuring visual identity and printed materials.">
+           <div class="project-caption">Social Project</div>
+         <div class="project-subcaption">Graphic Design - ID, Printed material</div>
+      </div>
+
+      <div class="project project-medium">
+        <img src="assets/livroeditorial2.png" alt="Editorial book design featuring page layouts, typography, and visual composition.">
+           <div class="project-caption">Book Editorial</div>
+         <div class="project-subcaption">Graphic Design - Editorial</div>
+      </div>
+
+      <div class="project project-small">
+        <img src="assets/poesias cavaleiro selvagem.gif" alt="Book cover featuring a horse illustration, a poetry excerpt, and the title "Poesias do Cavaleiro Selvagem."">
+             <div class="project-caption">Book Cover</div>
+         <div class="project-subcaption">Graphic Design - Watercolour and Design</div>
+      </div>
+
+    </section>
+
+
+    <!-- PROJETOS DIGITAIS -->
+    <section class="portfolio-row">
+
+          <div class="project project-tall project-keymockup">
+         <img src="assets/tfonboarding.gif" alt="TF Sports app onboarding screens featuring animated transitions and interface elements.">
+                 <div class="project-caption">Graphic Motion, Onboarding</div>
+         <div class="project-subcaption">Motion Design</div>
+      </div>
+      
+      <div class="project project-tall project-keymockup">
+        <img src="assets/tf.png" alt="TF Sports app interface assets featuring icons.">
+             <div class="project-caption">UI/UX, Product Design</div>
+         <div class="project-subcaption">Onboarding, Icons, Analysis and Adjustments on flow and aestetics</div>
+      </div>
+
+       <div class="text-cardinho">
+        <p>
+       Why do some interfaces simply feel more organized than others? Often, it comes down to consistency. Repeating visual decisions — from icon proportions and stroke weights to colors, typography, spacing, and shapes — creates patterns that our eyes can quickly recognize. <br>
+          This visual coherence reduces noise, strengthens hierarchy, and makes the experience feel easier to understand.
+        </p>
+      </div>
+
+
+    </section>
+
+
+    <!-- BLOCO DE TEXTO -->
+    <section class="portfolio-row">
+
+      <div class="text-card text-card-large">
+        <p>
+      From brand identity to UI/UX and motion, I guided students through the complete visual development of apps and games, turning classroom projects into hands-on design experiences.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- OUTROS PROJETOS -->
+    <!--
+    <section class="portfolio-row">
+
+      <div class="project project-small">
+        <img src="assets/projeto-9.jpg" alt="Projeto de identidade">
+      </div>
+
+      <div class="project project-small">
+        <img src="assets/projeto-10.jpg" alt="Projeto de ilustração">
+      </div>
+
+      <div class="project project-medium">
+        <img src="assets/projeto-11.jpg" alt="Projeto digital">
+      </div>
+
+    </section>
+-->
+    <!-- PROJETOS FINAIS -->
+    <section class="portfolio-row">
+
+      <div class="project project-wide">
+        <img src="assets/correasc.png" alt="Game design project featuring character artwork, animation, and user interface elements.">
+             <div class="project-caption">Game</div>
+         <div class="project-subcaption">Visual Design, Animation, UI/UX</div>
+      </div>
+
+      <div class="project project-medium">
+        <img src="assets/ru.png" alt="Rugido app visual identity featuring its logo and user interface design. Colorfull design.">
+             <div class="project-caption">Rugido App</div>
+         <div class="project-subcaption">Brand id, UI Design</div>
+      </div>
+
+      <div class="project project-medium">
+        <a href="projects/fonapp.html" title="View Fonapp health app project"><img src="assets/fonappprot.png" alt="Fonapp health app featuring its visual identity, logo, and user"></a>
+             <div class="project-caption">Health App</div>
+         <div class="project-subcaption">Brand, Id, UI/UX Design</div>
+      </div>
+
+    </section>
+
+  </main>
+<script src="https://unpkg.com/@lottiefiles/dotlottie-web@latest/dist/dotlottie-web.js"></script>
+
+  <div id="image-modal" class="image-modal">
+  <button class="image-modal-close" aria-label="Fechar">×</button>
+  <img id="modal-image" src="" alt="Project image enlarged">
+</div>
+  
+<script>
+  const animation = document.querySelector('.lottie-animation');
+
+  const dotLottie = new DotLottie({
+    canvas: animation,
+    autoplay: true,
+    loop: true,
+    src: animation.dataset.animation
+  });
+</script>
+
+    <!-- IMAGE MODAL -->
+  <script>
+  const modal = document.getElementById("image-modal");
+  const modalImage = document.getElementById("modal-image");
+  const closeButton = document.querySelector(".image-modal-close");
+
+  document.querySelectorAll(".project img").forEach(img => {
+        if (img.closest("a[href*='fonapp']")) return;
+    img.style.cursor = "pointer";
+
+    img.addEventListener("click", () => {
+      modalImage.src = img.src;
+      modalImage.alt = img.alt;
+      modal.classList.add("active");
+    });
+  });
+
+  closeButton.addEventListener("click", () => {
+    modal.classList.remove("active");
+  });
+
+  modal.addEventListener("click", (event) => {
+    if (event.target === modal) {
+      modal.classList.remove("active");
+    }
+  });
+</script>
+  
+</body>
+</html>
