@@ -196,6 +196,7 @@ I’m a designer with more than 15 years of experience creating graphic design, 
   const closeButton = document.querySelector(".image-modal-close");
 
   document.querySelectorAll(".project img").forEach(img => {
+        if (img.closest("a[href*='fonapp']")) return;
     img.style.cursor = "pointer";
 
     img.addEventListener("click", () => {
