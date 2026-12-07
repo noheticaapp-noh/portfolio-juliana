@@ -327,8 +327,11 @@ img {
   letter-spacing: -0.05em;
   line-height: 0.95;
   color: var(--text);
+   
 }
-
+.project-band-inner .portfolio-subtitle {
+  margin-bottom: 0;
+}
 .project-page-subtitle {
   font-family: inherit;
   font-size: 1.8rem;
