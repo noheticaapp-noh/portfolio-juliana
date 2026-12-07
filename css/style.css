@@ -340,11 +340,6 @@ img {
 }
 
 
-.project-page-partner {
-  margin-top: 0;
-  margin-bottom: 6.5rem; /* aumente para 7rem ou 8rem se quiser ainda mais espaço */
-}
-
 
 .project-page-subtitle {
   font-family: inherit;
@@ -355,12 +350,14 @@ img {
   line-height: 1.2;
 }
 
+
 .project-page-partner {
   font-size: 1rem;
   color: var(--subtext);
   max-width: 65ch;
-  margin: 0;
+  margin: 0 0 5rem;
 }
+
 
 .project-section {
   margin-bottom: 3.5rem;
