@@ -424,7 +424,7 @@ img {
 /* ---------- DARK PAGE ---------- */
 
 body.dark-page {
-  --bg: #111111;
+  --bg: #000000;
   --text: #eeeeea;
   --subtext: #d0d0cc;
 
