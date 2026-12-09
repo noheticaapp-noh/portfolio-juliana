@@ -413,29 +413,16 @@ img {
 
 /* ---------- RESPONSIVIDADE — PÁGINA DE PROJETO ---------- */
 
-@media (max-width: 800px) {
-  .project-page {
-    width: min(100% - 32px, 600px);
-    padding-top: 32px;
-  }
-
-  .project-page-header {
-    margin-bottom: 2.5rem;
-  }
-
-  .project-two-images {
-    grid-template-columns: 1fr;
-  }
-}
-
 @media (max-width: 480px) {
   .project-page {
     width: calc(100% - 24px);
     padding-top: 24px;
     padding-bottom: 60px;
   }
+}
 
-   /* TFSports — dark theme */
+/* ---------- DARK PAGE ---------- */
+
 body.dark-page {
   --bg: #111111;
   --text: #eeeeea;
@@ -450,9 +437,9 @@ body.dark-page {
   background: var(--bg);
 }
 
-.dark .project-back,
-.dark .project-section h2,
-.dark .project-section p,
-.dark .project-page-partner {
+.dark-page .project-back,
+.dark-page .project-section h2,
+.dark-page .project-section p,
+.dark-page .project-page-partner {
   color: var(--text);
 }
