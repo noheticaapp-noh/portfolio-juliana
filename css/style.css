@@ -434,3 +434,25 @@ img {
     padding-top: 24px;
     padding-bottom: 60px;
   }
+
+   /* TFSports — dark theme */
+body.tfsports-page {
+  --bg: #111111;
+  --text: #eeeeea;
+  --subtext: #d0d0cc;
+
+  background: var(--bg);
+  color: var(--text);
+}
+
+.tfsports-page .project-band,
+.tfsports-page .project-page {
+  background: var(--bg);
+}
+
+.tfsports-page .project-back,
+.tfsports-page .project-section h2,
+.tfsports-page .project-section p,
+.tfsports-page .project-page-partner {
+  color: var(--text);
+}
