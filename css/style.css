@@ -435,9 +435,7 @@ img {
     padding-bottom: 60px;
   }
 
-
-
-   /* Pinta a tela inteira (incluindo bordas externas, header e footer) só quando .project-page-dark estiver presente */
+/* Tema escuro exclusivo para TFSports — mantém o layout de .project-page */
 body:has(.project-page-dark) {
   background-color: #0b0d10;
   color: #f3f4f6;
@@ -454,9 +452,14 @@ body:has(.project-page-dark) {
   color: #ffffff;
 }
 
+.project-page-dark p,
+.project-page-dark li {
+  color: #d1d5db;
+}
+
 body:has(.project-page-dark) a,
 .project-page-dark a {
-  color: #e5e7eb;
+  color: #f3f4f6;
 }
 
 .project-page-dark figcaption,
@@ -464,7 +467,19 @@ body:has(.project-page-dark) a,
   color: #9ca3af;
 }
 
-  .project-page-header h1 {
-    font-size: 3rem;
-  }
+/* Garante que imagens nunca passem da largura da coluna e tenham respiro */
+.project-page-dark img,
+.project-page-dark figure {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
+
+.project-page-dark img {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+}
+
