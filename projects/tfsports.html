@@ -24,50 +24,50 @@
 
     <section class="project-section">
       <h2>Context</h2>
-      <p>A Platform connecting trainers and athletes. Onboarding screens, planing, UI, Animations.</p>
-      <p>First images bellow are my starting point of this design review. First how I've made the appointments; at the right, is how was the home of TFSports app, and beginning of style changes list.</p>
+      <p>A platform connecting trainers and athletes across onboarding screens, planning, UI, and animations.</p>
+      <p>The images below show my starting point for this review: appointments on the left, and the previous TFSports home screen with initial style notes on the right.</p>
       <img class="project-image" src="../assets/internas/tf2.png" alt="TFSports starting point screens for appointments and home.">
       <img class="project-image" src="../assets/internas/tf3.png" alt="TFSports home screen and initial style changes list.">
     </section>
 
     <section class="project-section">
       <h2>UI &amp; UX Review</h2>
-      <p>How design fundaments could help us enhance the quality using shot time?</p>
-      <p>I'll list a few chances here: Visual Consistency - they way shapes like icons are drawn will impact on unity sense of the icons group. Sizes, pixels on stroke, color, angles on curves, distance between parts of a draw, putting together as many common choices as possible, we can see unity between shapes. If we see unity we perceive as part of a group, giving visual pleasure and reducing noises on the understanding of each part of the navigation. One of first steps seeking bettter navigation and understandment was to make new icons. I started with tab bar and filter button icons.</p>
+      <p>How can design fundamentals improve quality within a tight timeline?</p>
+      <p>I'll list a few chances here: Shared rules across icons—stroke weight, curve angles, spacing, and sizing—reduce visual noise in navigation. I started by redrawing the tab bar and filter button icons.</p>
       <img class="project-image" src="../assets/internas/tf4.png" alt="TFSports visual consistency and icon design review.">
       <img class="project-image" src="../assets/internas/tf5.png" alt="TFSports tab bar and filter button icons.">
       <img class="project-image" src="../assets/internas/tf6.png" alt="TFSports icon refinement.">
-      <p>Gestalt laws - To higher the pregnancy and speed. up the sense of direction of user in terms of navigation, I set higher space between line of sport categories and first line of events category than between each line of event. And visual perception's magic here is about seeing groups, parts and wholes.</p>
-      <p>Contrast - Setting the background color a little bit "blakier" so we can see more clearly all the elements.</p>
+      <p>Gestalt laws - To raise the pregnance and speed up the user's sense of direction in navigation, I set a larger space between the sport categories row and the first events row than between each event row. And visual perception's magic here is about seeing groups, parts and wholes.</p>
+      <p>Contrast - Setting the background color a little bit darker so we can see all the elements more clearly.</p>
       <p>New design after Review x previous design</p>
       <img class="project-image" src="../assets/internas/tf3.png" alt="TFSports home before and after review comparison.">
-      <p>Home before and after review. The goal here was to propose better experience, using mobile team, not API, and deliver consistency, value, without user realizes the changes, but fells them.</p>
-      <p>Optimize infos - Instead of using name of sports category and icon of sports category. Changed to avatar icon of trainer, so the user can see a glimpse of who's teaching before enter event details.</p>
-      <p>Consistency once again - If there's a need to create new icon, with similar semantics, keep same shapes adding or subtracting elements. Bellow you can see profile icon on tab bar and profile user/trainer with no photo uploaded icon.</p>
+      <p>Home before and after review. The goal here was to propose a better experience using only the mobile team—without API changes—delivering consistency and value so users feel the improvements without noticing the changes.</p>
+      <p>Optimize info - Instead of showing the sport category name and icon, I changed it to the trainer's avatar so the user gets a glimpse of who is teaching before entering the event details.</p>
+      <p>Consistency once again - If there's a need to create a new icon with similar semantics, keep the same shapes and just add or subtract elements. Below you can see the profile icon on the tab bar and the no-photo profile icon for the user/trainer.</p>
     </section>
 
     <section class="project-section">
       <h2>Onboarding &amp; Flows</h2>
-      <p>I alve made an onboarding sequence of screens</p>
+      <p>I also made an onboarding sequence of screens.</p>
       <img class="project-image" src="../assets/internas/tf9.gif" alt="TFSports onboarding sequence speed 1.5 GIF.">
       <p>Onboarding. Speed 1.5 GIF</p>
-      <p>Signup / Sign in and Onboarding user of Trainer app Flow: New screens, some screen were taken off. Add steps bar with 3 states. Removed redundant fields, keep flow with sign up needs only and left most profile infos to collect another moment. Except social networking. Adjust disabled and able "continue" buttons.</p>
+      <p>Sign up / Sign in and Trainer Onboarding Flow: Added new screens and removed unnecessary ones. Added a 3-state progress bar. Removed redundant fields, keeping only what was needed for sign-up and leaving most profile info—except social links—to be collected later. Adjusted the disabled and enabled states of the "Continue" button.</p>
       <img class="project-image" src="../assets/internas/tf10.png" alt="TFSports signup, sign in and trainer onboarding flow.">
       <img class="project-image" src="../assets/internas/tf11.png" alt="TFSports steps bar with 3 states and trainer onboarding screens.">
       <p>Steps with 3 states</p>
-      <p>Onboarding the user trainer: Wallet and Schedule pages with tooltips on bubbles indicating how user's possible next actions.</p>
+      <p>Onboarding the trainer user: Wallet and Schedule pages with bubble tooltips indicating the user's possible next actions.</p>
     </section>
 
     <section class="project-section">
       <h2>Motion &amp; Technical Handoff</h2>
       <img class="project-image" src="../assets/internas/tf1.gif" alt="TFSports JSON loader animation GIF.">
-      <p>Later on, i've made an json animation to use as loader instead of common components. (GIF above) Motion + branding + cooperation: Think about shapes, parts of shapes, synthesis of them, and add some moves. Motion can be more than motion to a product and as a splash screen motion we should be careful on planning formats. For instance, Android Splash screens needs AVD files and maybe a kindly help of a dev. We used shapeshifter to turn my motion in AVD, copying the SVG codes on each frame of timeline. On IOS, it was easier, a json file on second screen loading app and same json at same size and position loading home. To user, it looks like just one loading.</p>
-      <p>Lottie/bodymovin json animations: Most people use lottie plugin to export json files. And Adobe after effects to work on motion. But when it comes to animate more complex movments, similar to real life, in other words, animating instead of motion graphics; I personally don like to draw on after effects. I prefer animate or Harmony, but despite lottie has Adobe animate plugin, its a Beta with a lot of restrictions. So after many tries, sizes, errors, I got the girl animation using Duik Bassel to rig and decrease size of file. But lottie doen't read it, so it has to be Bodymovin after bake the animation. This way, we were able do reduce from 4mb to 238kb the file.</p>
+      <p>Later on, I made a JSON animation to use as a loader instead of standard components (GIF above). Motion + branding + cooperation: Think about shapes, parts of shapes, synthesis of them, and add movement. Motion can be more than decoration in a product, and for a splash screen we need to plan formats carefully. For instance, Android splash screens need AVD files and a little help from a dev. We used Shape Shifter to convert my animation into AVD by copying the SVG code on each frame of the timeline. On iOS, it was simpler: a JSON file on the second loading screen and the same JSON at the exact same size and position while loading Home—so to the user, it looks like one seamless load.</p>
+      <p>Lottie/Bodymovin JSON animations: Most people use the Lottie plugin to export JSON files and Adobe After Effects to work on motion. But when it comes to animating more complex, lifelike movements—character animation rather than motion graphics—I personally don't like drawing in After Effects. I prefer Adobe Animate or Harmony. Even though Lottie has an Adobe Animate plugin, it's a beta with many restrictions. After many tries, file sizes, and errors, I built the girl animation using Duik Bassel to rig it and reduce the file size. Since Lottie doesn't read it directly, I had to export via Bodymovin after baking the animation. This way, we reduced the file from 4 MB to 238 KB.</p>
     </section>
 
     <section class="project-section">
       <h2>Wrapping up</h2>
-      <p>I've worked as Product Designer, UX, studyed metrics and conducting Design Methods.</p>
+      <p>I worked as a Product and UX Designer across UI consistency, onboarding flows, metrics analysis, and technical motion handoff—delivering lightweight assets ready for iOS and Android production.</p>
        </section>
 
     <a class="project-back" href="../index.html">← Back to portfolio</a>
