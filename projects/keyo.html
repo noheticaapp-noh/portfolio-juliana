@@ -30,14 +30,29 @@
 
     <section class="project-section">
       <h2>Motion &amp; Visuals</h2>
-      <lottie-player class="project-image" src="../assets/internas/0.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/1.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/2.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/3.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/4.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/5.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/6.json" background="transparent" speed="1" loop autoplay></lottie-player>
-      <lottie-player class="project-image" src="../assets/internas/7.json" background="transparent" speed="1" loop autoplay></lottie-player>
+
+      <!-- Bloco 1: topo à direita -->
+      <div style="display: flex; justify-content: flex-end; margin-bottom: 24px;">
+        <lottie-player style="width: 240px; max-width: 100%;" src="../assets/internas/0.json" background="transparent" speed="1" loop autoplay></lottie-player>
+      </div>
+
+      <!-- Grade 2x2 (linhas 2 e 3 lado a lado) -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 32px;">
+        <lottie-player style="width: 100%;" src="../assets/internas/1.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <lottie-player style="width: 100%;" src="../assets/internas/2.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <lottie-player style="width: 100%;" src="../assets/internas/3.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <lottie-player style="width: 100%;" src="../assets/internas/4.json" background="transparent" speed="1" loop autoplay></lottie-player>
+      </div>
+
+      <!-- Bloco inferior: celular, dispositivo e bloco de código -->
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 24px;">
+        <lottie-player style="width: 240px; max-width: 100%;" src="../assets/internas/5.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 24px;">
+          <lottie-player style="width: 160px; max-width: 100%;" src="../assets/internas/6.json" background="transparent" speed="1" loop autoplay></lottie-player>
+          <lottie-player style="width: 220px; max-width: 100%;" src="../assets/internas/7.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        </div>
+      </div>
+
       <p>@ 2022 by Juliana Miranda.</p>
     </section>
 
