@@ -26,8 +26,8 @@
       <h2>Context</h2>
       <p>A platform connecting trainers and athletes across onboarding screens, planning, UI, and animations.</p>
       <p>The images below show my starting point for this review: appointments on the left, and the previous TFSports home screen with initial style notes on the right.</p>
-      <img class="project-image" src="../assets/internas/tf2.png" alt="TFSports starting point screens for appointments and home.">
-      </section>
+      <img class="project-image" src="../assets/internas/tf1.gif" alt="TFSports JSON loader animation GIF.">
+            </section>
 
     <section class="project-section">
       <h2>UI &amp; UX Review</h2>
@@ -58,7 +58,6 @@
 
     <section class="project-section">
       <h2>Motion &amp; Technical Handoff</h2>
-      <img class="project-image" src="../assets/internas/tf1.gif" alt="TFSports JSON loader animation GIF.">
       <p>Later on, I made a JSON animation to use as a loader instead of standard components (GIF above). Motion + branding + cooperation: Think about shapes, parts of shapes, synthesis of them, and add movement. Motion can be more than decoration in a product, and for a splash screen we need to plan formats carefully. For instance, Android splash screens need AVD files and a little help from a dev. We used Shape Shifter to convert my animation into AVD by copying the SVG code on each frame of the timeline. On iOS, it was simpler: a JSON file on the second loading screen and the same JSON at the exact same size and position while loading Home—so to the user, it looks like one seamless load.</p>
       <p>Lottie/Bodymovin JSON animations: Most people use the Lottie plugin to export JSON files and Adobe After Effects to work on motion. But when it comes to animating more complex, lifelike movements—character animation rather than motion graphics—I personally don't like drawing in After Effects. I prefer Adobe Animate or Harmony. Even though Lottie has an Adobe Animate plugin, it's a beta with many restrictions. After many tries, file sizes, and errors, I built the girl animation using Duik Bassel to rig it and reduce the file size. Since Lottie doesn't read it directly, I had to export via Bodymovin after baking the animation. This way, we reduced the file from 4 MB to 238 KB.</p>
     </section>
