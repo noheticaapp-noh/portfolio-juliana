@@ -435,6 +435,35 @@ img {
     padding-bottom: 60px;
   }
 
+
+
+   /* Pinta a tela inteira (incluindo bordas externas, header e footer) só quando .project-page-dark estiver presente */
+body:has(.project-page-dark) {
+  background-color: #0b0d10;
+  color: #f3f4f6;
+}
+
+.project-page-dark {
+  background-color: #0b0d10;
+  color: #f3f4f6;
+}
+
+.project-page-dark h1,
+.project-page-dark h2,
+.project-page-dark h3 {
+  color: #ffffff;
+}
+
+body:has(.project-page-dark) a,
+.project-page-dark a {
+  color: #e5e7eb;
+}
+
+.project-page-dark figcaption,
+.project-page-dark .meta {
+  color: #9ca3af;
+}
+
   .project-page-header h1 {
     font-size: 3rem;
   }
