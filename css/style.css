@@ -436,7 +436,7 @@ img {
   }
 
    /* TFSports — dark theme */
-body.tfsports-page {
+body.dark-page {
   --bg: #111111;
   --text: #eeeeea;
   --subtext: #d0d0cc;
@@ -445,14 +445,14 @@ body.tfsports-page {
   color: var(--text);
 }
 
-.tfsports-page .project-band,
-.tfsports-page .project-page {
+.dark-page .project-band,
+.dark-page .project-page {
   background: var(--bg);
 }
 
-.tfsports-page .project-back,
-.tfsports-page .project-section h2,
-.tfsports-page .project-section p,
-.tfsports-page .project-page-partner {
+.dark .project-back,
+.dark .project-section h2,
+.dark .project-section p,
+.dark .project-page-partner {
   color: var(--text);
 }
