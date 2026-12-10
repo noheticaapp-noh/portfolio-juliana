@@ -249,14 +249,23 @@ img {
     min-height: 240px;
   }
 
-  .text-card,
+ .text-card,
   .text-card-large {
     min-height: 240px;
     padding: 32px 24px;
   }
 
+  .text-cardinho {
+    padding: 28px 24px;
+  }
+
   .text-card p {
     font-size: 1.5rem;
+  }
+
+  .text-cardinho p {
+    font-size: 1.35rem;
+    line-height: 1.3;
   }
 }
 
