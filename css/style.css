@@ -157,6 +157,7 @@ img {
   justify-content: center;
   padding: 30px 4%;
   background: #e8e8e3;
+  box-sizing: border-box;
 }
 
 .text-cardinho p {
