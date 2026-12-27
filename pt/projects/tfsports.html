@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juliana Miranda — Portfolio — TFSports</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+</head>
+
+<body class="dark-page">
+
+  <header class="project-band">
+    <div class="project-band-inner">
+      <a class="project-back" href="../index.html">← Back to portfolio</a>
+      <h1>TFSports</h1>
+      <p class="portfolio-subtitle">Client: Track n Field / as Mesa Mobile Thinking Designer</p>
+    </div>
+  </header>
+<main class="project-page">
+  
+    <section class="project-section">
+      <h2>Context</h2>
+      <p>A platform connecting trainers and athletes across onboarding screens, planning, UI, and animations. The app had a confusing interface with weak depth, grouping, contrast, and clarity. Taking advantage of a window when the API team was unavailable, I focused on improving the overall experience with minimal effort and time.</p>
+     <p>Scope: mobile-only UI, onboarding flows, and production-ready motion assets.</p>
+      <p>The images below show my starting point for this review: appointments on the left, and the previous TFSports home screen with initial style notes on the right.</p>
+      <img class="project-image" src="../assets/internas/tf1.gif" alt="Animated geometric loader used for loading states in the TFSports app.">
+            </section>
+
+    <section class="project-section">
+      <h2>UI &amp; UX Review</h2>
+      <p>How can design fundamentals improve quality within a tight timeline?</p>
+      <p>Shared rules across icons—stroke weight, curve angles, spacing, and sizing—reduce visual noise in navigation. I started by redrawing the tab bar and filter button icons.</p>
+      <img class="project-image" src="../assets/internas/tf4.png" alt="Icon set comparison showing consistent stroke weight, curve angles, and spacing across TFSports icons.">
+      <img class="project-image" src="../assets/internas/tf5.png" alt="Refined tab bar and filter icons designed for clearer navigation.">
+      <img class="project-image" src="../assets/internas/tf6.png" alt="Profile and no-photo user/trainer icons sharing base shapes with added or removed elements.">
+      <p>Gestalt laws - To raise the pregnance and speed up the user's sense of direction in navigation, I set a larger space between the sport categories row and the first events row than between each event row. And visual perception's magic here is about seeing groups, parts and wholes.</p>
+      <p>Contrast - Setting the background color a little bit darker so we can see all the elements more clearly.</p>
+      <p>Home screen comparison: updated design versus previous version.</p>
+      <p>The goal here was to propose a better experience using only the mobile team—without API changes—delivering consistency and value so users feel the improvements without noticing the changes.</p>
+      <p>Optimize info - Instead of showing the sport category name and icon, I changed it to the trainer's avatar so the user gets a glimpse of who is teaching before entering the event details.</p>
+      <p>Consistency once again - If there's a need to create a new icon with similar semantics, keep the same shapes and just add or subtract elements. Shown below: the profile icon on the tab bar and the no-photo profile icon for the user/trainer.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Onboarding &amp; Flows</h2>
+     <p>Streamlining sign-up and trainer activation.</p>
+      <img class="project-image" src="../assets/internas/tf9.gif" alt="TFSports onboarding sequence speed 1.5 GIF.">
+      <p>Onboarding flow preview (1.5x speed).</p>
+      <p>Sign up / Sign in and Trainer Onboarding Flow: Added new screens and removed unnecessary ones. Added a 3-state progress bar. Removed redundant fields, keeping only what was needed for sign-up and leaving most profile info—except social links—to be collected later. Adjusted the disabled and enabled states of the "Continue" button.</p>
+     <p>In a platform with multiple categories, sections, and user types, early confusion and extra form fields create unnecessary friction before users ever reach core value. Simplifying sign-up, deferring secondary profile details, and adding clear progress cues and guided hints helped structure a more direct path into key areas like schedule and wallet.</p>
+      <img class="project-image" src="../assets/internas/tf10.png" alt="Trainer onboarding screens showing the three-state step indicator and enabled or disabled continue states.">
+      <img class="project-image" src="../assets/internas/tf11.png" alt="TFSports steps bar with 3 states and trainer onboarding screens.">
+      <p>Trainer onboarding flow with the three-step progress indicator.</p>
+      <p>Onboarding the trainer user: Wallet and Schedule pages with bubble tooltips indicating the user's possible next actions.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Motion &amp; Technical Handoff</h2>
+      <p>To replace standard loading components, I created a JSON animation to use as a loader instead of standard components (GIF above).  Motion can be more than decoration in a product, and for a splash screen we need to plan formats carefully. For instance, Android splash screens need AVD files and a little help from a dev. We used Shape Shifter to convert my animation into AVD by copying the SVG code on each frame of the timeline. On iOS, it was simpler: a JSON file on the second loading screen and the same JSON at the exact same size and position while loading Home—so to the user, it looks like one seamless load.</p>
+      <p>Lottie/Bodymovin JSON animations: Most people use the Lottie plugin to export JSON files and Adobe After Effects to work on motion. But when it comes to animating more complex, lifelike movements—character animation rather than motion graphics. After Effects is limiting for frame-by-frame character movement, so I animated in Adobe Animate/Harmony. Even though Lottie has an Adobe Animate plugin, it's a beta with many restrictions. After many tries, file sizes, and errors, I built the girl animation using Duik Bassel to rig it and reduce the file size. Since Lottie doesn't read it directly, I had to export via Bodymovin after baking the animation. This way, we reduced the file from 4 MB to 238 KB.</p>
+    <p>Cutting asset weight from 4 MB to 238 KB and aligning platform-specific formats for Android and iOS helped protect loading responsiveness, reduce payload overhead, and keep production handoff practical within tight engineering constraints.</p>
+    </section>
+
+    <section class="project-section">
+      <h2>Wrapping up</h2>
+      <p>Working across UI consistency, onboarding flows, and technical motion handoff, I improved clarity and experience within tight time and scope constraints—delivering lightweight assets ready for iOS and Android production.</p>
+       </section>
+
+    <a class="project-back" href="../index.html">← Back to portfolio</a>
+
+  </main>
+
+</body>
+
+</html>
